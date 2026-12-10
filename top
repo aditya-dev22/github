@@ -1,0 +1,4 @@
+git branch tell that in which branch u are in 
+git branch dev (created)
+git switch dev (now i in dev branch)
+create a folder top
