@@ -1,4 +1,13 @@
 git branch tell that in which branch u are in 
 git branch dev (created)
 git switch dev (now i in dev branch)
-create a folder top
+create a folder top and write some branch info 
+then i go to the github look for pull request after that i merge dev branch to master that is on the top
+merge request and confirm it now i can see the changes 
+github pa to ho gya ab local me bhi dalne ka liya 
+git switch master and then git pull origin master the u see master has top file 
+nxt
+if i create a branch on github and now i want in local use 
+git fetch 
+nxt 1
+
