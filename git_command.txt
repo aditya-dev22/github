@@ -1,0 +1,13 @@
+git init 
+git status 
+git add (file name)
+git add .  (untrack to stage)
+git commit -m "anything u want to print" (stage to track)
+git restore agar koi file delete ho gai ho ye kam jab kre ga jab apki file track ho 
+next i do is i alredy write code in my local and then i make a repo on github afer make a repo in last there is name alredy have a repo u copy the command like (git remote add origin http...)
+then check git remote -v
+then make a token on github after that 
+git remote set url origin http:/token paste here then @githyb.com/aditya-dev22/enter u repo name
+check git remote -v
+git push master
+now what u write in local is visible in github repo
