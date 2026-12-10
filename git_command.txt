@@ -11,3 +11,9 @@ git remote set url origin http:/token paste here then @githyb.com/aditya-dev22/e
 check git remote -v
 git push master
 now what u write in local is visible in github repo
+if your code is not on github use this 
+press ctrl +s then 
+git status 
+git add git_commit.txt
+git commit -m "added git command"
+git push origin master
